@@ -136,6 +136,8 @@ h2{font:400 27px/1.2 var(--serif);margin:0 0 10px}
 .gallery.gallery-masonry{display:block;columns:3 200px;column-gap:10px}
 .gallery.gallery-masonry > *,.gallery.gallery-masonry > *:nth-child(n){display:block;width:100%;height:auto;margin:0 0 10px;break-inside:avoid}
 .gallery.gallery-lead > *:first-child{column-span:all}
+/* an odd photo left over under the lead closes the gallery full width, so the columns stay even */
+.gallery.gallery-lead > *:last-child:nth-child(even):not(:nth-child(2)){column-span:all}
 /* exactly four tiles: an even two-by-two */
 .gallery > *:first-child:nth-last-child(4),.gallery > *:first-child:nth-last-child(4) ~ *{grid-column:span 3;grid-row:span 2}
 .gallery > *:first-child:nth-last-child(2),.gallery > *:first-child:nth-last-child(2) ~ *{grid-column:span 3;grid-row:span 2}
